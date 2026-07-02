@@ -1,0 +1,90 @@
+{
+  "table": "leads",
+  "columns": [
+    {
+      "name": "id",
+      "type": "UUID",
+      "pk": true,
+      "check_constraint": null,
+      "nullable": false
+    },
+    {
+      "name": "name",
+      "type": "TEXT",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": false
+    },
+    {
+      "name": "email",
+      "type": "TEXT",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": true
+    },
+    {
+      "name": "phone",
+      "type": "TEXT",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": true
+    },
+    {
+      "name": "company",
+      "type": "TEXT",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": true
+    },
+    {
+      "name": "status",
+      "type": "TEXT",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": false
+    },
+    {
+      "name": "source",
+      "type": "TEXT",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": true
+    },
+    {
+      "name": "assigned_to",
+      "type": "UUID",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": true
+    },
+    {
+      "name": "deal_value",
+      "type": "NUMERIC(12,2)",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": true
+    },
+    {
+      "name": "notes",
+      "type": "TEXT",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": true
+    },
+    {
+      "name": "created_at",
+      "type": "TIMESTAMPTZ",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": false
+    },
+    {
+      "name": "updated_at",
+      "type": "TIMESTAMPTZ",
+      "pk": false,
+      "check_constraint": null,
+      "nullable": false
+    }
+  ],
+  "rows": []
+}
